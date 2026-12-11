@@ -23,3 +23,11 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Secretos y credenciales locales (nunca versionar)
+.env.*
+!.env.example
+auth_output.txt
+muestreos-*.json
+*-credentials.json
+service-account*.json

@@ -88,7 +88,7 @@ Cada mejora se evalúa según:
 **Estado**: Especificación completa creada
 
 **Funcionalidades propuestas**:
-- 🔐 **Firma digital automática de reportes PDF**
+- 🔐 **Firma digital automática de reportes PDF** (idea, NO implementada)
 - ⛓️ **Registro blockchain de hashes de documentos**
 - 👁️ **Auditoría granular de accesos y acciones**
 - 💾 **Sistema de backup multinivel automático**
@@ -422,7 +422,7 @@ Cada mejora se evalúa según:
 
 ---
 
-#### **7. 🤖 INTELIGENCIA ARTIFICIAL AVANZADA**
+#### **7. 🤖 INTELIGENCIA ARTIFICIAL AVANZADA** (idea, NO implementada)
 **Fecha agregada**: 19 enero 2026  
 **Estado**: Idea conceptual  
 
@@ -508,7 +508,7 @@ Cada mejora se evalúa según:
 
 ---
 
-#### **10. 📱 APP MÓVIL NATIVA**
+#### **10. 📱 APP MÓVIL NATIVA** (idea, NO implementada)
 **Fecha agregada**: 19 enero 2026  
 **Estado**: Concepto  
 
@@ -609,7 +609,7 @@ Cada mejora se evalúa según:
 | AI Avanzada | Alta | 8 sem | Alto | Alto | 🔴 | Análisis pendiente |
 | Dashboard Ejecutivo | Media | 3 sem | Medio | Medio | 🟡 | Análisis pendiente |
 | Integración ERP | Alta | 12 sem | Alto | Alto | 🔴 | Análisis pendiente |
-| App Móvil Nativa | Alta | 16 sem | Alto | Medio | 🔴 | Análisis pendiente |
+| App Móvil Nativa (idea, no implementada) | Alta | 16 sem | Alto | Medio | 🔴 | Análisis pendiente |
 | Temas Personalizables | Baja | 2 días | Bajo | Bajo | 🟢 | Listo |
 | Búsqueda Global | Media | 5 días | Bajo | Medio | 🟢 | Listo |
 | Export Excel | Baja | 2 días | Bajo | Medio | 🟢 | Listo |

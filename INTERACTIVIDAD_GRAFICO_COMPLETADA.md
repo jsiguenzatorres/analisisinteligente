@@ -275,7 +275,7 @@ const [isGeneratingReport, setIsGeneratingReport] = useState(false);
 - Exportación de subconjuntos filtrados
 - Análisis de patrones visuales
 
-### **🤖 FASE 6: INTELIGENCIA ARTIFICIAL** (Futuro)
+### **🤖 FASE 6: INTELIGENCIA ARTIFICIAL** (idea futura, NO implementada: el sistema actual usa reglas, no IA)
 - Sugerencias automáticas de filtros
 - Detección de patrones anómalos
 - Recomendaciones de muestreo inteligente
